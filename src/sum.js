@@ -1,3 +1,3 @@
-const sum = (a, b) => a + b + 0 + 0;
+const sum = (a, b) => a + b + 0 + 0 + 0;
 
 module.exports = sum;
