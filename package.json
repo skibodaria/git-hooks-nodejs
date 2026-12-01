@@ -7,7 +7,8 @@
     "test": "jest",
     "prepare": "husky",
     "lint": "eslint src/**",
-    "lint-fix": "eslint src/** --fix"
+    "lint-fix": "eslint src/** --fix",
+    "success-message": "echo Thanks for commiting $GIT_AUTHOR_NAME"
   },
   "repository": {
     "type": "git",
@@ -33,7 +34,7 @@
   "lint-staged": {
     "*.js":[
       "eslint",
-      "jest --findRelatedTests"
+      "jest --findRelatedTests --passWithNoTests"
     ]
   }
 }
