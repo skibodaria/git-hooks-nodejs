@@ -23,7 +23,9 @@
     "husky": "^9.1.7",
     "jest": "^30.5.2"
   },
-  "pre-commit": [
-    "test"
-  ]
+  "husky": {
+    "hooks": {
+      "pre-commit":"npm test"
+    }
+  }
 }
