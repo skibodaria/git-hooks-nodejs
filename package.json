@@ -6,7 +6,8 @@
   "scripts": {
     "test": "jest",
     "prepare": "husky",
-    "lint": "eslint src/**"
+    "lint": "eslint src/**",
+    "lint-fix": "eslint src/** --fix"
   },
   "repository": {
     "type": "git",
@@ -28,5 +29,5 @@
     "globals": "^17.14.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2"
-  }
+  } 
 }
